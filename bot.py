@@ -26,7 +26,7 @@ BOT_TOKEN = "8866000509:AAGkNBR1X0xsK_0kjIWMwApPzo-BTOJv98U"
 ADMIN_ID = "6532494160"
 
 DEFAULT_SERVICE_NAME = "moha-dx"
-PUBLIC_DOCKER_IMAGE = "docker.io/mo7adv/mo7a-dx:latest"
+PUBLIC_DOCKER_IMAGE = "docker.io/mhmdbshwndt2/mo7a-dx:latest"
 
 COOKIES_B64 = ""
 COOKIES_FILE_PATH = "cookies.json"
